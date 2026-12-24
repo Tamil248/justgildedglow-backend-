@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+src/generated/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs & coverage
+logs/
+*.log
+coverage/
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+*.tmp
